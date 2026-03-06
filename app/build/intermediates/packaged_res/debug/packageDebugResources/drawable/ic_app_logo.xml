@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Stylized "Ab" Monogram Logo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,75.5 L42.5,75.5 L55.5,50.5 L61.5,50.5 L75.5,78.5 L75.5,83.5 L69.5,83.5 L68.5,81.5 L47.5,81.5 L46.5,83.5 L40.5,83.5 L54.5,55.5 L54.5,55.5 L48.5,75.5 Z M49.5,71.5 L63.5,71.5 L56.5,57.5 L49.5,71.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61.5,50.5 L75.5,78.5 L75.5,83.5 L80.5,83.5 C86.5,83.5 91.5,78.5 91.5,72.5 C91.5,66.5 86.5,61.5 80.5,61.5 L66.5,61.5 L61.5,50.5 Z M72.5,66.5 L80.5,66.5 C83.5,66.5 86.5,69.5 86.5,72.5 C86.5,75.5 83.5,78.5 80.5,78.5 L77.5,78.5 L72.5,66.5 Z" />
+</vector>

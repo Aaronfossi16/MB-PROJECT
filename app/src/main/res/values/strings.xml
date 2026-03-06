@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Notify Me</string>
+    <string name="welcome_message">Welcome to Notify Me 😎</string>
+    <string name="recent_notifications">Recent Notifications</string>
+    <string name="all_filter">All</string>
+    <string name="unread_filter">Unread</string>
+    <string name="create_new_alert">Create New Alert</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="timezone">Timezone</string>
+    <string name="date_format">Date Format</string>
+    <string name="appearance">Appearance</string>
+</resources>

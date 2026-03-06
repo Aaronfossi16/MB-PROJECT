@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_stat_card_priority.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_stat_card_priority.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_filter_chip_selected.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_filter_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_gradient_card.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_gradient_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_rounded_card.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_rounded_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_stat_card_scheduled.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_stat_card_scheduled.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_stat_card_total.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_stat_card_total.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_circle_red.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_circle_red.xml"
+    },
+    {
+        "merged": "com.smartnotification.app-debug-48:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.smartnotification.app-main-50:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_priority_medium.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_priority_medium.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_button_secondary.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_button_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_sidebar_item_selected.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_sidebar_item_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_notification_unread.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_notification_unread.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_priority_critical.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_priority_critical.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_priority_high.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_priority_high.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_calendar_day_selected.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_calendar_day_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_notification_read.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_notification_read.xml"
+    },
+    {
+        "merged": "com.smartnotification.app-debug-48:/drawable_background_image_png.png.flat",
+        "source": "com.smartnotification.app-main-50:/drawable/background_image_png.png"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_timeline_dot.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_timeline_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_stat_card_unread.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_stat_card_unread.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_timeline_line.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_timeline_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_step_indicator.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_step_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_step_completed.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_step_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_app_logo_png.png.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\app_logo_png.png"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_calendar_day_today.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_calendar_day_today.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_priority_indicator.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_priority_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_calendar_day.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_calendar_day.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_priority_low.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_priority_low.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_danger_zone.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_danger_zone.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_filter_chip_unselected.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_filter_chip_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_ic_app_logo.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\ic_app_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_accent_color_selected.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_accent_color_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\drawable_bg_badge_red.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\drawable\\bg_badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-debug-48:\\anim_fade_out.xml.flat",
+        "source": "C:\\Users\\Aaron\\.gradle\\daemon\\9.2.1\\com.smartnotification.app-main-50:\\anim\\fade_out.xml"
+    }
+]

@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.smartnotification.app-mergeDebugResources-46:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Aaron\\.gradle\\caches\\9.2.1\\transforms\\78b57335d1e47553e769768d9ff46695\\workspace\\transformed\\appcompat-1.7.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "29,30,31,32,33,34,35,41",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "1311,1381,1465,1549,1645,1747,1849,2247",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "1376,1460,1544,1640,1742,1844,1938,2331"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Aaron\\AndroidStudioProjects\\kotlin-app\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "354"
+                    },
+                    "to": {
+                        "startLines": "36",
+                        "startColumns": "4",
+                        "startOffsets": "1943",
+                        "endLines": "40",
+                        "endColumns": "12",
+                        "endOffsets": "2242"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Aaron\\AndroidStudioProjects\\kotlin-app\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "7,29,34,35,9,32,8,13,14,15,28,10,24,26,31,17,18,20,19,30,3,4,5,22,23,12,27",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "232,1096,1283,1332,320,1233,274,472,517,562,1050,372,910,956,1188,612,666,768,716,1141,95,139,183,822,866,430,1003",
+                        "endColumns": "41,44,48,48,51,44,45,44,44,44,45,52,40,46,44,53,49,48,51,46,43,43,43,43,43,41,46",
+                        "endOffsets": "269,1136,1327,1376,367,1273,315,512,557,602,1091,420,946,998,1228,661,711,812,763,1183,134,178,222,861,905,467,1045"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,97,142,191,240,292,337,383,428,473,518,564,617,658,705,750,804,854,903,955,1002,1046,1090,1134,1178,1222,1264",
+                        "endColumns": "41,44,48,48,51,44,45,44,44,44,45,52,40,46,44,53,49,48,51,46,43,43,43,43,43,41,46",
+                        "endOffsets": "92,137,186,235,287,332,378,423,468,513,559,612,653,700,745,799,849,898,950,997,1041,1085,1129,1173,1217,1259,1306"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="red_500">#FFFF0000</color>
+    <color name="red_600">#FFDC2626</color>
+    <color name="red_700">#FFB91C1C</color>
+    
+    <!-- Background Colors -->
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#FF0A0A0A</color>
+    <color name="card_background">#FF111111</color>
+    <color name="hover_background">#FF1A1A1A</color>
+    
+    <!-- Text Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_400">#FF8A8A8A</color>
+    <color name="gray_500">#FF666666</color>
+    <color name="gray_600">#FF333333</color>
+    
+    <!-- Priority Colors -->
+    <color name="priority_critical">#FFFF0000</color>
+    <color name="priority_high">#FFF97316</color>
+    <color name="priority_medium">#FFEAB308</color>
+    <color name="priority_low">#FF22C55E</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#FF22C55E</color>
+    <color name="warning">#FFF59E0B</color>
+    <color name="info">#FF3B82F6</color>
+    
+    <!-- Accent Colors -->
+    <color name="orange_500">#FFF97316</color>
+    <color name="yellow_500">#FFEAB308</color>
+    <color name="green_500">#FF22C55E</color>
+    <color name="blue_500">#FF3B82F6</color>
+    <color name="purple_500">#FFA855F7</color>
+    <color name="pink_500">#FFEC4899</color>
+    <color name="cyan_500">#FF06B6D4</color>
+    
+    <!-- Border Colors -->
+    <color name="border_color">#FF333333</color>
+    <color name="border_light">#FF444444</color>
+</resources>
